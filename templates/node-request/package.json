@@ -1,11 +1,11 @@
 {
   "name": "camoufox-reverse-node-request",
   "version": "1.0.0",
-  "description": "Camoufox逆向 - 纯Node.js算法还原模板",
+  "description": "Camoufox\u9006\u5411 - \u7eafNode.js\u7b97\u6cd5\u8fd8\u539f\u6a21\u677f",
   "main": "main.js",
   "scripts": {
     "start": "node main.js",
-    "test": "node test.js"
+    "test": "node ../../w3x.js"
   },
   "dependencies": {
     "axios": "^1.7.0",
